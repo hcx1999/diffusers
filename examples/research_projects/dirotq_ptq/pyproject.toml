@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffusers-dirotq-experiment"
+version = "0.3.0"
+description = "Experimental DiRotQ reference runtime for Diffusers PixArt"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.7", "safetensors>=0.4", "diffusers"]
+
+[tool.setuptools.packages.find]
+include = ["dirotq_plugin*"]
