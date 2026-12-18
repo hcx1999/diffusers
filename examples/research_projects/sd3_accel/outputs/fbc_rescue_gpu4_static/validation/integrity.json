@@ -1,0 +1,11 @@
+{
+  "valid_timed_calls": 1320,
+  "valid_scored_images": 1320,
+  "configurations": 11,
+  "prompts": 120,
+  "gpu_uuid": "GPU-57335ea0-4e88-99f0-8e4a-b7035e61eb4e",
+  "smoke_validation_overlap": 0,
+  "timed_compiler_activity": 0,
+  "maximum_latency_ms": 1415.7861154526472,
+  "validation_gpu_session_seconds": 1696.78211142309
+}

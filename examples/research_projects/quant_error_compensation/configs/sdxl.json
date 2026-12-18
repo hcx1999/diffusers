@@ -1,0 +1,13 @@
+{
+  "model_id": "stabilityai/stable-diffusion-xl-base-1.0",
+  "model_revision": "main",
+  "family": "sdxl",
+  "height": 1024,
+  "width": 1024,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "seeds": [42, 2026],
+  "warmup": 2,
+  "repeats": 3,
+  "compile": false
+}

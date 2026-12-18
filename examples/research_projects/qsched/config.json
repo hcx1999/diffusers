@@ -1,0 +1,19 @@
+{
+  "model": "stabilityai/sdxl-turbo",
+  "revision": "71153311d3dbb46851df1931d3ca6e939de83304",
+  "calibration_revision": "35636da44cdc7cef8916b122a12e4aa9e2df80c1",
+  "benchmark_revision": "15b0a659e066e763d0e9a6cd8f00e25f8af5e084",
+  "size": 512,
+  "image_seed": 42,
+  "split_seed": 20261124,
+  "search_seed": 753,
+  "coarse_grid": 5,
+  "refinement_trials": 24,
+  "calibration_count": 20,
+  "smoke_count": 12,
+  "validation_count": 120,
+  "test_count": 500,
+  "search_batch": 4,
+  "latency_repeats": 2,
+  "gpu_budget_hours": 20
+}

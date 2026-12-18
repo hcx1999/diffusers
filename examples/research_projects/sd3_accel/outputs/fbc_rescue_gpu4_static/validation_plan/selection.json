@@ -1,0 +1,208 @@
+{
+  "methods": [
+    {
+      "name": "static_fbc_s20_t0.04",
+      "family": "static_fbc",
+      "value": {
+        "threshold": 0.04,
+        "cutoff": null
+      },
+      "steps": 20,
+      "shift": 4.0,
+      "mode": "compiled"
+    },
+    {
+      "name": "static_fbc_s20_t0.08",
+      "family": "static_fbc",
+      "value": {
+        "threshold": 0.08,
+        "cutoff": null
+      },
+      "steps": 20,
+      "shift": 4.0,
+      "mode": "compiled"
+    },
+    {
+      "name": "static_fbc_s20_t0.06",
+      "family": "static_fbc",
+      "value": {
+        "threshold": 0.06,
+        "cutoff": null
+      },
+      "steps": 20,
+      "shift": 4.0,
+      "mode": "compiled"
+    }
+  ],
+  "screen_policy": {
+    "baseline_ms": 1388.1191566666666,
+    "purpose": "Promote only useful cache configurations; apply to completed 12-prompt results before opening validation.",
+    "speed_reference": "closest stock control with mean latency at most 102% of the candidate",
+    "required_real_work_skipped": true,
+    "minimum_same_step_latency_reduction": 0.03,
+    "minimum_hps_ratio_balanced": 0.975,
+    "maximum_clip_points_loss_balanced": 0.5,
+    "maximum_latency_balanced_ms": 950.0,
+    "minimum_hps_ratio_fast_exploration": 0.96,
+    "minimum_hps_absolute_gain_vs_matched_stock_fast": 0.004,
+    "maximum_clip_points_loss_vs_matched_stock_fast": 0.3,
+    "maximum_latency_delta_vs_matched_stock_fast_ms": 55.0,
+    "maximum_promotions": 4
+  },
+  "ranking": [
+    {
+      "name": "static_fbc_s28_t0.04",
+      "closest_stock": "stock_s20_shift4",
+      "latency_ms": 1066.8698957500358,
+      "delta_ms": 14.009511253485925,
+      "hps_vs_28_pct": -1.3491189427312866,
+      "hps_gain_vs_stock": -0.00482177734375,
+      "clip_gain_vs_stock": 0.32047605514526367,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.04",
+      "closest_stock": "stock_s16_shift3",
+      "latency_ms": 877.6729704501728,
+      "delta_ms": -8.867635391652584,
+      "hps_vs_28_pct": -1.8068557268722474,
+      "hps_gain_vs_stock": 0.007425944010416685,
+      "clip_gain_vs_stock": 0.6225372950236014,
+      "balanced": true,
+      "fast": true
+    },
+    {
+      "name": "static_fbc_s28_t0.06",
+      "closest_stock": "stock_s16_shift3",
+      "latency_ms": 919.73394403855,
+      "delta_ms": 33.19333819672465,
+      "hps_vs_28_pct": -2.9116189427312755,
+      "hps_gain_vs_stock": 0.004160563151041685,
+      "clip_gain_vs_stock": -0.28852224349975586,
+      "balanced": false,
+      "fast": true
+    },
+    {
+      "name": "static_fbc_s20_t0.06",
+      "closest_stock": "stock_s14_shift3",
+      "latency_ms": 794.9993334089717,
+      "delta_ms": -8.425042188415887,
+      "hps_vs_28_pct": -2.5158314977973717,
+      "hps_gain_vs_stock": 0.009490966796875,
+      "clip_gain_vs_stock": 0.030020395914714726,
+      "balanced": false,
+      "fast": true
+    },
+    {
+      "name": "static_fbc_s28_t0.08",
+      "closest_stock": "stock_s14_shift3",
+      "latency_ms": 800.8604425316056,
+      "delta_ms": -2.563933065781953,
+      "hps_vs_28_pct": -3.892483480176212,
+      "hps_gain_vs_stock": 0.00542195638020837,
+      "clip_gain_vs_stock": -0.7394315401713065,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.08",
+      "closest_stock": "stock_s12_shift3",
+      "latency_ms": 711.01641561836,
+      "delta_ms": -9.178612070778968,
+      "hps_vs_28_pct": -3.4347466960352513,
+      "hps_gain_vs_stock": 0.00831095377604163,
+      "clip_gain_vs_stock": 0.5009613037109375,
+      "balanced": false,
+      "fast": true
+    },
+    {
+      "name": "static_fbc_s28_t0.1",
+      "closest_stock": "stock_s12_shift3",
+      "latency_ms": 709.108446414272,
+      "delta_ms": -11.086581274867058,
+      "hps_vs_28_pct": -8.222053964757714,
+      "hps_gain_vs_stock": -0.005839029947916685,
+      "clip_gain_vs_stock": 0.4625660578409807,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.1",
+      "closest_stock": "stock_s10_shift4",
+      "latency_ms": 643.7274043758711,
+      "delta_ms": 7.518716311703201,
+      "hps_vs_28_pct": -9.49201541850221,
+      "hps_gain_vs_stock": -0.010854085286458315,
+      "clip_gain_vs_stock": -1.345229148864746,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.04_cut10",
+      "closest_stock": "stock_s12_shift3",
+      "latency_ms": 741.0508810232083,
+      "delta_ms": 20.855853334069252,
+      "hps_vs_28_pct": -6.136426211453749,
+      "hps_gain_vs_stock": 0.00032552083333331483,
+      "clip_gain_vs_stock": 0.7098407745361328,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.04_cut13",
+      "closest_stock": "stock_s12_shift3",
+      "latency_ms": 752.7701229167482,
+      "delta_ms": 32.575095227609154,
+      "hps_vs_28_pct": -4.202230176211453,
+      "hps_gain_vs_stock": 0.00604248046875,
+      "clip_gain_vs_stock": 1.3004603385925293,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.06_cut10",
+      "closest_stock": "stock_s10_shift4",
+      "latency_ms": 660.5381338546673,
+      "delta_ms": 24.32944579049945,
+      "hps_vs_28_pct": -8.445759911894267,
+      "hps_gain_vs_stock": -0.00776163736979163,
+      "clip_gain_vs_stock": 0.11123307545979699,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.06_cut13",
+      "closest_stock": "stock_s10_shift4",
+      "latency_ms": 698.4561046895882,
+      "delta_ms": 62.24741662542033,
+      "hps_vs_28_pct": -6.105451541850226,
+      "hps_gain_vs_stock": -0.0008443196614583148,
+      "clip_gain_vs_stock": 0.18172057469685754,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.08_cut10",
+      "closest_stock": "stock_s8_shift5",
+      "latency_ms": 595.4193081706762,
+      "delta_ms": 41.27369914203882,
+      "hps_vs_28_pct": -9.426624449339204,
+      "hps_gain_vs_stock": 0.00035603841145837034,
+      "clip_gain_vs_stock": -0.6885889371236189,
+      "balanced": false,
+      "fast": false
+    },
+    {
+      "name": "static_fbc_s20_t0.08_cut13",
+      "closest_stock": "stock_s8_shift5",
+      "latency_ms": 612.580367208769,
+      "delta_ms": 58.43475818013155,
+      "hps_vs_28_pct": -6.353248898678421,
+      "hps_gain_vs_stock": 0.009440104166666685,
+      "clip_gain_vs_stock": -0.48656368255615234,
+      "balanced": false,
+      "fast": false
+    }
+  ]
+}

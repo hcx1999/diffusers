@@ -1,0 +1,660 @@
+{
+  "total_valid_calls": 6000,
+  "timed_compiler_activity": 0,
+  "slow_call_rule": "latency > 5 seconds or latency > 3 times the method median; all timed calls retained",
+  "attempts": {
+    "20261204T171351412875Z": {
+      "status": "failed",
+      "gpu_uuid": "GPU-57335ea0-4e88-99f0-8e4a-b7035e61eb4e",
+      "error": "KeyboardInterrupt: ",
+      "elapsed_s": 4563.385369505733
+    },
+    "20261204T183038376948Z": {
+      "status": "scored",
+      "gpu_uuid": "GPU-57335ea0-4e88-99f0-8e4a-b7035e61eb4e",
+      "elapsed_s": 3534.868685958907
+    }
+  },
+  "call_counts_by_attempt": {
+    "20261204T171351412875Z": 3276,
+    "20261204T183038376948Z": 2724
+  },
+  "methods": {
+    "eager_s28_shift3": {
+      "stats": {
+        "count": 1000,
+        "mean_ms": 1724.934444380924,
+        "median_ms": 1724.031119607389,
+        "p95_ms": 1735.1095071062446,
+        "max_ms": 1857.3031891137362,
+        "over_5s": 0,
+        "over_3x_median": 0
+      },
+      "p99_ms": 1741.7702333629131,
+      "images_matching_across_repeats": 500,
+      "slowest_ten": [
+        {
+          "case": "819b0449b21c8241219f09f9d3dceb186f3334d3",
+          "repeat": 1,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1857.3031891137362,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "173e0270455255e910673db41935e59d5e8694a5",
+          "repeat": 1,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1749.5964709669352,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "b7c5b8d9e80905c02eaa272da98489ea5b950b1d",
+          "repeat": 0,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1749.284092336893,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "75a4c15a99ec2efced28e23693cda0608aa69443",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1749.2114007472992,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "f666ddace20b643d536d6fad9c0e837934918870",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1748.8354742527008,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "2a95018dbfedd5901d68aa96ff5134e65864b02c",
+          "repeat": 1,
+          "position": 5,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1748.6228365451097,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "2b0d54c311e14c15de17f420ea9912257639b08a",
+          "repeat": 1,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1743.7651827931404,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "5e656e6702f7465ce9c26c8964c1eac885730070",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1743.5897272080183,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "0984d9a7827c5eae856b8b1a01f1c64a588cc9e0",
+          "repeat": 0,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1742.3824910074472,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "e393ef263a29b99b97b9e02adb0df028f93f2f62",
+          "repeat": 0,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1741.983711719513,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        }
+      ],
+      "flagged_calls": []
+    },
+    "compiled_s28_shift3": {
+      "stats": {
+        "count": 1000,
+        "mean_ms": 1392.9925883226097,
+        "median_ms": 1392.4274872988462,
+        "p95_ms": 1402.3367037065327,
+        "max_ms": 1422.7327965199947,
+        "over_5s": 0,
+        "over_3x_median": 0
+      },
+      "p99_ms": 1409.6628484129906,
+      "images_matching_across_repeats": 500,
+      "slowest_ten": [
+        {
+          "case": "25664a83ef83e70846f70f82b2024f86bb7fe281",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1422.7327965199947,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "62f0177a0bc7f4e64cb1082cfdf1051581174c5a",
+          "repeat": 1,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1419.4470550864935,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "894b15c56d6bbb2f9c18c39340f21c70b87ca945",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1415.247606113553,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "819b0449b21c8241219f09f9d3dceb186f3334d3",
+          "repeat": 0,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1413.3688360452652,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "595783ff5a33e083b866317a27aada48c9a2b7da",
+          "repeat": 1,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1411.4745017141104,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "4b692949b654e0fdf7e08f22e01f5de3f18281c2",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1411.2427942454815,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "a24cc8d019824fc1802279f49a5c625ac6da0e07",
+          "repeat": 1,
+          "position": 5,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1411.2186543643475,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "0984d9a7827c5eae856b8b1a01f1c64a588cc9e0",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1410.9268300235271,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "7d226bcddabb0956f6b82ea0eeda919bc1795335",
+          "repeat": 1,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1410.6065388768911,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "7d226bcddabb0956f6b82ea0eeda919bc1795335",
+          "repeat": 0,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1410.325227305293,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        }
+      ],
+      "flagged_calls": []
+    },
+    "static_fbc_s20_t0.06": {
+      "stats": {
+        "count": 1000,
+        "mean_ms": 780.69603635557,
+        "median_ms": 782.773052342236,
+        "p95_ms": 827.923372015357,
+        "max_ms": 1142.1817541122437,
+        "over_5s": 0,
+        "over_3x_median": 0
+      },
+      "p99_ms": 837.2644949145615,
+      "images_matching_across_repeats": 500,
+      "slowest_ten": [
+        {
+          "case": "e393ef263a29b99b97b9e02adb0df028f93f2f62",
+          "repeat": 1,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 1142.1817541122437,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        },
+        {
+          "case": "67ee683d6660ee06085cb2d443d2764d6d6eb45b",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 862.2635751962662,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 5
+        },
+        {
+          "case": "67ee683d6660ee06085cb2d443d2764d6d6eb45b",
+          "repeat": 1,
+          "position": 3,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 862.0845954865217,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 5
+        },
+        {
+          "case": "3d23f11b7d9de1fe27573e8f5952e160dc79acf4",
+          "repeat": 1,
+          "position": 2,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 844.2424554377794,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        },
+        {
+          "case": "69a6e8e914fe927efcea6091ec301bb02c05e55a",
+          "repeat": 1,
+          "position": 3,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 843.5385972261429,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        },
+        {
+          "case": "20e7d679d1c7e2faa5437d24db64716b04b954c4",
+          "repeat": 1,
+          "position": 5,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 843.2711716741323,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        },
+        {
+          "case": "cb93662a78ba345fd3b47377a0bfcf7d27fd8d6f",
+          "repeat": 1,
+          "position": 2,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 842.8763207048178,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        },
+        {
+          "case": "435816f198f1d369c81bf42c19a6c97f3c1aaf2a",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 842.7366595715284,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        },
+        {
+          "case": "c02b2bbc762768bcb9e11bd1ea37097500685bd8",
+          "repeat": 0,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 842.4366135150194,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        },
+        {
+          "case": "f4a7d38feb389990db7fae17f9bdcd285054b044",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 838.5787215083838,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 6
+        }
+      ],
+      "flagged_calls": []
+    },
+    "stock_s14_shift3": {
+      "stats": {
+        "count": 1000,
+        "mean_ms": 794.9085385035723,
+        "median_ms": 794.0716315060854,
+        "p95_ms": 803.6324369721115,
+        "max_ms": 824.8983826488256,
+        "over_5s": 0,
+        "over_3x_median": 0
+      },
+      "p99_ms": 810.0854796543717,
+      "images_matching_across_repeats": 500,
+      "slowest_ten": [
+        {
+          "case": "538a803064d30ae6239a0f48a84d4fe3c2923319",
+          "repeat": 1,
+          "position": 3,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 824.8983826488256,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "2e6c110159f27e53bbd68dbec633c23b5fb6e361",
+          "repeat": 1,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 819.6380063891411,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "1529a0ffee00e03023b9ff7341893f703fbd51d0",
+          "repeat": 0,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 816.0756751894951,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "cd16d18d9b3032b375a82d5b50b97dfaafc7d309",
+          "repeat": 0,
+          "position": 5,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 814.1910955309868,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "ebf25357d76f737c6cfe6ac0fdd8598efe6b09fb",
+          "repeat": 1,
+          "position": 5,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 813.8690311461687,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "6237080e360275d2a28fdc9c840f0258ed61857f",
+          "repeat": 0,
+          "position": 3,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 813.3203443139791,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "f96266823e81a95d2ed1d614bd368b51b52bd1a4",
+          "repeat": 1,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 811.487503349781,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "819b0449b21c8241219f09f9d3dceb186f3334d3",
+          "repeat": 1,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 811.4605080336332,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "f6d40c91ad15f57c9d95f6c4f91f26bb929e4c5c",
+          "repeat": 1,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 811.3343846052885,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "511945d9469bff2f5692cbbab68fd14f5a5f501c",
+          "repeat": 1,
+          "position": 5,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 811.1045323312283,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        }
+      ],
+      "flagged_calls": []
+    },
+    "static_fbc_s20_t0.08": {
+      "stats": {
+        "count": 1000,
+        "mean_ms": 698.424169132486,
+        "median_ms": 703.4404752776027,
+        "p95_ms": 742.7845337428153,
+        "max_ms": 765.3653863817453,
+        "over_5s": 0,
+        "over_3x_median": 0
+      },
+      "p99_ms": 751.5605072490871,
+      "images_matching_across_repeats": 500,
+      "slowest_ten": [
+        {
+          "case": "bbee6f8ae1454d1c0b60ef15c9e11dfc71e2a6ea",
+          "repeat": 0,
+          "position": 5,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 765.3653863817453,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "e114d27da50e3dc203f12271b9e449158d1fe4a1",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 763.0755789577961,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "2a95018dbfedd5901d68aa96ff5134e65864b02c",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 761.9495391845703,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "3917468ea40164ca8d093df507c37b9cd3b5ac23",
+          "repeat": 0,
+          "position": 3,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 761.7787960916758,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "ea0775a56bc50bff48d1eabd3ee1a2b124d36fbe",
+          "repeat": 0,
+          "position": 1,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 758.3023514598608,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "1248a252d89d2ef22f8d3ec47f41d21ee2162884",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 755.1621403545141,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "67ee683d6660ee06085cb2d443d2764d6d6eb45b",
+          "repeat": 0,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 755.0971321761608,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "659f2615a6fe29e3e59bb726a94b1e185437f4e2",
+          "repeat": 0,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 754.6891923993826,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "3a86eb44ca101d9bc51a8c70de98f90724244a7f",
+          "repeat": 0,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 752.4764575064182,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        },
+        {
+          "case": "659f2615a6fe29e3e59bb726a94b1e185437f4e2",
+          "repeat": 1,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 752.4439673870802,
+          "peak_mib": 19284.6259765625,
+          "cache_hits": 8
+        }
+      ],
+      "flagged_calls": []
+    },
+    "stock_s12_shift3": {
+      "stats": {
+        "count": 1000,
+        "mean_ms": 711.7560566179454,
+        "median_ms": 710.9407503157854,
+        "p95_ms": 720.6078075803816,
+        "max_ms": 748.7635482102633,
+        "over_5s": 0,
+        "over_3x_median": 0
+      },
+      "p99_ms": 726.282839551568,
+      "images_matching_across_repeats": 500,
+      "slowest_ten": [
+        {
+          "case": "c02b2bbc762768bcb9e11bd1ea37097500685bd8",
+          "repeat": 0,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 748.7635482102633,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "473e4a5b85132f03341bc6c67ccded4d2aac8a5a",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 743.1498784571886,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "59f0706b857bc5dfd64df1fbcdf0c80f5176193f",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 730.7491824030876,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "f988ec91b73be3a1c86bd01d55352dc575fb0a18",
+          "repeat": 0,
+          "position": 4,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 730.0655953586102,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "894b15c56d6bbb2f9c18c39340f21c70b87ca945",
+          "repeat": 0,
+          "position": 2,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 729.4866777956486,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "c54d45263d12b51eab42e38328c5c0dec4c19012",
+          "repeat": 1,
+          "position": 1,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 728.8028877228498,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "ab358677812e425fe978f99c5e764ce1e431b929",
+          "repeat": 0,
+          "position": 0,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 728.2659504562616,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "e393ef263a29b99b97b9e02adb0df028f93f2f62",
+          "repeat": 1,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 728.1199973076582,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "5c2208e6b9f07087033455e938a80266cee940c7",
+          "repeat": 0,
+          "position": 2,
+          "attempt": "20261204T183038376948Z",
+          "latency_ms": 727.2349298000336,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        },
+        {
+          "case": "cd16d18d9b3032b375a82d5b50b97dfaafc7d309",
+          "repeat": 1,
+          "position": 4,
+          "attempt": "20261204T171351412875Z",
+          "latency_ms": 727.0887568593025,
+          "peak_mib": 19236.6259765625,
+          "cache_hits": 0
+        }
+      ],
+      "flagged_calls": []
+    }
+  }
+}

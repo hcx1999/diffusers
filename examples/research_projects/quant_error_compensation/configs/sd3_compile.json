@@ -1,0 +1,17 @@
+{
+  "model_id": "stabilityai/stable-diffusion-3-medium-diffusers",
+  "model_revision": "main",
+  "family": "sd3",
+  "height": 1024,
+  "width": 1024,
+  "steps": 28,
+  "guidance_scale": 7.0,
+  "max_sequence_length": 256,
+  "seeds": [
+    42,
+    2026
+  ],
+  "warmup": 2,
+  "repeats": 3,
+  "compile": true
+}

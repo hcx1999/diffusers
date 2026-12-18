@@ -1,0 +1,38 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu_uuid": "57335ea0-4e88-99f0-8e4a-b7035e61eb4e",
+  "capability": [
+    9,
+    0
+  ],
+  "total_memory_bytes": 84929347584,
+  "cuda_visible_devices": "GPU-57335ea0-4e88-99f0-8e4a-b7035e61eb4e",
+  "torch_cuda": "12.6",
+  "compiler": {
+    "CC": {
+      "path": "/workspace/lab-cjh/users/wzk/quant-error-compensation/toolchain/bin/x86_64-conda-linux-gnu-gcc",
+      "version": "13.4.0"
+    },
+    "CXX": {
+      "path": "/workspace/lab-cjh/users/wzk/quant-error-compensation/toolchain/bin/x86_64-conda-linux-gnu-g++",
+      "version": "13.4.0"
+    }
+  },
+  "thread_env": {
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": null,
+    "TORCHINDUCTOR_COMPILE_THREADS": null
+  },
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "torchvision": "0.24.1+cu126",
+    "torchao": "0.15.0",
+    "diffusers": "0.42.0.dev0",
+    "transformers": "5.4.0",
+    "accelerate": "1.12.0",
+    "lpips": "0.1.4",
+    "torchmetrics": "1.8.2"
+  },
+  "git_sha": "86ef420b17363c28e36ebad6b58555e9aa8feda2",
+  "nvidia_smi": "Sat Dec  5 01:13:52 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 550.127.08             Driver Version: 550.127.08     CUDA Version: 12.4     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA H100 80GB HBM3          On  |   00000000:18:00.0 Off |                    0 |\n| N/A   37C    P0            211W /  700W |   72503MiB /  81559MiB |     42%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA H100 80GB HBM3          On  |   00000000:2A:00.0 Off |                    0 |\n| N/A   33C    P0             70W /  700W |       1MiB /  81559MiB |      0%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   2  NVIDIA H100 80GB HBM3          On  |   00000000:3A:00.0 Off |                    0 |\n| N/A   53C    P0            510W /  700W |   28974MiB /  81559MiB |     97%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   3  NVIDIA H100 80GB HBM3          On  |   00000000:5D:00.0 Off |                    0 |\n| N/A   33C    P0            121W /  700W |   63838MiB /  81559MiB |      0%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   4  NVIDIA H100 80GB HBM3          On  |   00000000:9A:00.0 Off |                    0 |\n| N/A   30C    P0            102W /  700W |     528MiB /  81559MiB |      0%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   5  NVIDIA H100 80GB HBM3          On  |   00000000:AB:00.0 Off |                    0 |\n| N/A   57C    P0            605W /  700W |   28988MiB /  81559MiB |     92%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   6  NVIDIA H100 80GB HBM3          On  |   00000000:BA:00.0 Off |                    0 |\n| N/A   35C    P0            120W /  700W |    3750MiB /  81559MiB |    100%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   7  NVIDIA H100 80GB HBM3          On  |   00000000:DB:00.0 Off |                    0 |\n| N/A   33C    P0            120W /  700W |    3844MiB /  81559MiB |    100%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n+-----------------------------------------------------------------------------------------+\n"
+}

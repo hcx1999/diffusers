@@ -1,0 +1,189 @@
+{
+  "status": "inventory_only",
+  "config": {
+    "model_id": "stabilityai/stable-diffusion-3-medium-diffusers",
+    "model_revision": "ea42f8cef0f178587cf766dc8129abd379c90671",
+    "family": "sd3",
+    "height": 1024,
+    "width": 1024,
+    "steps": 28,
+    "guidance_scale": 7.0,
+    "max_sequence_length": 256,
+    "seeds": [
+      42
+    ],
+    "warmup": 3,
+    "repeats": 2,
+    "compile_mode": "default",
+    "fullgraph": false,
+    "initial_budget_s": 1800,
+    "probe_budget_s": 900
+  },
+  "model_snapshot": "/workspace/lab-cjh/users/wzk/quant-error-compensation/cache/huggingface/hub/models--stabilityai--stable-diffusion-3-medium-diffusers/snapshots/ea42f8cef0f178587cf766dc8129abd379c90671",
+  "assets": {
+    "transformer": [
+      {
+        "name": "diffusion_pytorch_model.safetensors",
+        "bytes": 4169981408
+      }
+    ],
+    "text_encoder": [
+      {
+        "name": "model.safetensors",
+        "bytes": 247323896
+      }
+    ],
+    "text_encoder_2": [
+      {
+        "name": "model.safetensors",
+        "bytes": 1389382176
+      }
+    ],
+    "text_encoder_3": [
+      {
+        "name": "model-00001-of-00002.safetensors",
+        "bytes": 4994582104
+      },
+      {
+        "name": "model-00002-of-00002.safetensors",
+        "bytes": 4530066248
+      }
+    ],
+    "vae": [
+      {
+        "name": "diffusion_pytorch_model.safetensors",
+        "bytes": 167666654
+      }
+    ]
+  },
+  "scheduler": {
+    "class": "FlowMatchEulerDiscreteScheduler",
+    "config": {
+      "num_train_timesteps": 1000,
+      "shift": 3.0,
+      "use_dynamic_shifting": false,
+      "base_shift": 0.5,
+      "max_shift": 1.15,
+      "base_image_seq_len": 256,
+      "max_image_seq_len": 4096,
+      "invert_sigmas": false,
+      "shift_terminal": null,
+      "use_karras_sigmas": false,
+      "use_exponential_sigmas": false,
+      "use_beta_sigmas": false,
+      "time_shift_type": "exponential",
+      "stochastic_sampling": false,
+      "_use_default_values": [
+        "use_karras_sigmas",
+        "invert_sigmas",
+        "max_image_seq_len",
+        "use_exponential_sigmas",
+        "shift_terminal",
+        "max_shift",
+        "time_shift_type",
+        "stochastic_sampling",
+        "use_dynamic_shifting",
+        "use_beta_sigmas",
+        "base_image_seq_len",
+        "base_shift"
+      ],
+      "_class_name": "FlowMatchEulerDiscreteScheduler",
+      "_diffusers_version": "0.29.0.dev0"
+    },
+    "shift": 3.0,
+    "timesteps": [
+      1000.0,
+      987.380615234375,
+      974.1077270507812,
+      960.1293334960938,
+      945.3875122070312,
+      929.8179321289062,
+      913.3489990234375,
+      895.9003295898438,
+      877.3818969726562,
+      857.6923217773438,
+      836.7166748046875,
+      814.3247680664062,
+      790.3682861328125,
+      764.6771240234375,
+      737.0558471679688,
+      707.2785034179688,
+      675.0823364257812,
+      640.1602172851562,
+      602.1505737304688,
+      560.625,
+      515.0720825195312,
+      464.87603759765625,
+      409.288818359375,
+      347.39263916015625,
+      278.0487976074219,
+      199.8269805908203,
+      110.90573120117188,
+      8.928571701049805
+    ],
+    "sigmas": [
+      1.0,
+      0.9873806238174438,
+      0.9741077423095703,
+      0.9601293206214905,
+      0.9453874826431274,
+      0.9298179149627686,
+      0.9133489727973938,
+      0.895900309085846,
+      0.8773819208145142,
+      0.857692301273346,
+      0.8367166519165039,
+      0.8143247961997986,
+      0.7903682589530945,
+      0.764677107334137,
+      0.7370558381080627,
+      0.7072784900665283,
+      0.6750823259353638,
+      0.6401602029800415,
+      0.602150559425354,
+      0.5606250166893005,
+      0.5150721073150635,
+      0.4648760259151459,
+      0.40928882360458374,
+      0.34739264845848083,
+      0.2780487835407257,
+      0.19982698559761047,
+      0.1109057292342186,
+      0.008928571827709675,
+      0.0
+    ]
+  },
+  "git_sha": "86ef420b17363c28e36ebad6b58555e9aa8feda2",
+  "versions": {
+    "diffusers": "0.42.0.dev0",
+    "torch": "2.9.1+cu126",
+    "transformers": "5.4.0",
+    "accelerate": "1.12.0",
+    "pytorch-fid": "0.3.0",
+    "lpips": "0.1.4",
+    "nvidia-ml-py": "12.575.51"
+  },
+  "sd3_transformer_cache_method": false,
+  "sd3_transformer_source": "/workspace/lab-cjh/users/wzk/quant-error-compensation/diffusers/src/diffusers/models/transformers/transformer_sd3.py",
+  "gpu_inventory": [
+    "0, GPU-3cd8fa37-1ec5-a6db-9191-6c0fea19e4fe, NVIDIA H100 80GB HBM3, 69599 MiB, 0 %",
+    "1, GPU-8b9bc5de-3871-c567-120d-f73428fc2655, NVIDIA H100 80GB HBM3, 46018 MiB, 98 %",
+    "2, GPU-b98ba15b-dbbf-5c46-aa87-90f1c46a41b0, NVIDIA H100 80GB HBM3, 46054 MiB, 82 %",
+    "3, GPU-a768bd98-ec6f-6428-ac7a-e69be2b61bc2, NVIDIA H100 80GB HBM3, 63550 MiB, 0 %",
+    "4, GPU-57335ea0-4e88-99f0-8e4a-b7035e61eb4e, NVIDIA H100 80GB HBM3, 3340 MiB, 100 %",
+    "5, GPU-6b32b796-3c62-dd71-54e1-6c9241567535, NVIDIA H100 80GB HBM3, 46034 MiB, 99 %",
+    "6, GPU-a99f36c4-757c-90fc-2964-72493f2e0e42, NVIDIA H100 80GB HBM3, 3332 MiB, 100 %",
+    "7, GPU-209e0e59-1e35-cd62-9cec-ea51981e4e46, NVIDIA H100 80GB HBM3, 3338 MiB, 100 %"
+  ],
+  "compute_process_inventory": [
+    "GPU-3cd8fa37-1ec5-a6db-9191-6c0fea19e4fe, 1494855, 1722 MiB",
+    "GPU-3cd8fa37-1ec5-a6db-9191-6c0fea19e4fe, 1501605, 67828 MiB",
+    "GPU-8b9bc5de-3871-c567-120d-f73428fc2655, 587615, 46008 MiB",
+    "GPU-b98ba15b-dbbf-5c46-aa87-90f1c46a41b0, 590252, 46044 MiB",
+    "GPU-a768bd98-ec6f-6428-ac7a-e69be2b61bc2, 3656675, 63540 MiB",
+    "GPU-57335ea0-4e88-99f0-8e4a-b7035e61eb4e, 1494856, 3300 MiB",
+    "GPU-6b32b796-3c62-dd71-54e1-6c9241567535, 584672, 46024 MiB",
+    "GPU-a99f36c4-757c-90fc-2964-72493f2e0e42, 1494857, 3292 MiB",
+    "GPU-209e0e59-1e35-cd62-9cec-ea51981e4e46, 1494858, 3298 MiB"
+  ]
+}

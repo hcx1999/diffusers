@@ -1,0 +1,59 @@
+{
+  "rule": "Rank distinct categories by the best prompt's sum of HPS-gain and LPIPS-gain percentile ranks for FBC 0.06 vs stock 14. Prefer gains on both metrics. Break ties by case ID.",
+  "examples": [
+    {
+      "id": "f19bbd2bfe45eef04fb1acc1170ae4656e19c5a4",
+      "prompt": "Ancient village under construction, at sunset, very wide angle, high details, action fantasy, very wide angle view, ",
+      "category": "landscape",
+      "seed": 42,
+      "hps_gain": 0.07275390625,
+      "lpips_reduction": 0.4567299336194992,
+      "rank_score": 1.978
+    },
+    {
+      "id": "4a866e701209bb2e99bc8e408c8ac311254344b6",
+      "prompt": "an image for a digital intelligent solution that automate procedures and people processes in various areas like business and sales, powerd by ia ",
+      "category": "logo",
+      "seed": 42,
+      "hps_gain": 0.05908203125,
+      "lpips_reduction": 0.40447166562080383,
+      "rank_score": 1.938
+    },
+    {
+      "id": "564ee1777ca7c46d4bae4d35d5a68b35db83fc44",
+      "prompt": "MERCEDESBENZ GClass 2022 in black color, Taken in the Giza Streets, in Front of pyramids, Front view of the car with the lights on, a Professional picture, Taken Bu DSLR CAMERA, 8K, HDR, Octane render, photorealistic, Cinematic View, Blue Lights ",
+      "category": "vehicles",
+      "seed": 42,
+      "hps_gain": 0.060546875,
+      "lpips_reduction": 0.3839140832424164,
+      "rank_score": 1.918
+    },
+    {
+      "id": "3d06e150ae44031115e2cce1556d6f73d8b31db5",
+      "prompt": "Picadilly Gardens in Manchester has been transformed into a lush botanical gardens with abudant flowers and dense foliage. The photography has been shot with a Canon RF 2870mm camera with vibrant natural lighting with crystal clear definition. The picture has a high level of detailing ",
+      "category": "plants",
+      "seed": 42,
+      "hps_gain": 0.02880859375,
+      "lpips_reduction": 0.49453121423721313,
+      "rank_score": 1.883
+    },
+    {
+      "id": "3684576b1edbde9f54ea497f30ba331b6231877f",
+      "prompt": "extreme closeup mouth, 32k uhd, 85 years old woman mouth, eating spilling sliced crumbled pizza, style of Estée Lauder, photo of patrick demarchelier, softbox lighting to create even illumination and white red green colors, shot with a Canon EOS 5D Mark IV and an EF 100mm f2.8L Macro IS USM lens at f4 and 1160s ",
+      "category": "food",
+      "seed": 42,
+      "hps_gain": 0.04638671875,
+      "lpips_reduction": 0.35120487213134766,
+      "rank_score": 1.858
+    },
+    {
+      "id": "6977373ea498f2bf369cad190c1be920b70ddf20",
+      "prompt": "A photograph of a group of african adult male friends watching soccer and screaming in excitement because the soccer team they are watching on the television just scored the game winning goal. Shot from the perspective of the tv towards the couch, full body ",
+      "category": "people",
+      "seed": 42,
+      "hps_gain": 0.056396484375,
+      "lpips_reduction": 0.33192160725593567,
+      "rank_score": 1.832
+    }
+  ]
+}

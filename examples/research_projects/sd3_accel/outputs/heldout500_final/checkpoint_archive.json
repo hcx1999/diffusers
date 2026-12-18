@@ -1,0 +1,7 @@
+{
+  "archive": "checkpoint_tail.tar",
+  "files": 4086,
+  "images": 1362,
+  "calls": 2724,
+  "layout": "Pre-resume checkpoints are in calls/ and images/. The archive contains the remaining checkpoints at the same relative paths. calls.jsonl contains all timings."
+}
